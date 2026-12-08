@@ -114,8 +114,12 @@ export function ProblemPicker({ services, initial = "burst", compact }: { servic
               })}
               <Link
                 href="/book"
-                className="flex aspect-square flex-col justify-between rounded-[1.6rem] border border-dashed border-abyss/25 p-4 text-abyss transition-colors hover:border-petrol hover:text-petrol sm:p-5 phone:!aspect-auto phone:h-[5.25rem] phone:w-[7.75rem] phone:rounded-[1.2rem] phone:!p-2.5"
+                className="group/else relative flex aspect-square flex-col justify-between rounded-[1.6rem] p-4 text-abyss transition-colors hover:text-petrol sm:p-5 phone:!aspect-auto phone:h-[5.25rem] phone:w-[7.75rem] phone:rounded-[1.2rem] phone:!p-2.5"
               >
+                {/* The dashed outline as an SVG stroke: a CSS dashed border on a rounded box cost the first paint of this grid ~30 ms on the GPU */}
+                <svg aria-hidden className="pointer-events-none absolute inset-0 size-full overflow-visible text-abyss/25 transition-colors group-hover/else:text-petrol">
+                  <rect x="0.5" y="0.5" className="[height:calc(100%-1px)] [rx:25px] [width:calc(100%-1px)] phone:[rx:18.7px]" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="4 4" vectorEffect="non-scaling-stroke" />
+                </svg>
                 <span className="grid size-11 place-items-center rounded-full bg-abyss/5 phone:size-8">
                   <ArrowRight size={20} />
                 </span>
