@@ -27,7 +27,9 @@ export function DropletZoom() {
 
       el.dataset.enhanced = "true";
       gsap.set(rules, { opacity: 0, yPercent: 60 });
-      gsap.set(shade, { opacity: 0 });
+      // Painted from the start (invisibly, on its own layer): drawing this full-screen gradient for the first
+      // time just as the rules fade in froze a first visit for 80-100 ms
+      gsap.set(shade, { opacity: 0.002 });
 
       const tl = gsap.timeline({
         defaults: { ease: "none" },
@@ -172,7 +174,7 @@ export function DropletZoom() {
               className="object-cover"
             />
           </div>
-          <div data-shade className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,34,47,0.85)_0%,rgba(6,34,47,0.35)_60%,rgba(6,34,47,0.1)_100%)] phone:bg-none phone:bg-abyss/70" />
+          <div data-shade className="absolute inset-0 will-change-[opacity] phone:will-change-auto bg-[linear-gradient(90deg,rgba(6,34,47,0.85)_0%,rgba(6,34,47,0.35)_60%,rgba(6,34,47,0.1)_100%)] phone:bg-none phone:bg-abyss/70" />
         </div>
 
         {/* Desktop glass: a ring of the same photo bent toward the centre (the refraction at the edge) */}
