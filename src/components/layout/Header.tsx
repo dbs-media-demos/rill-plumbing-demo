@@ -10,23 +10,25 @@ import { Button } from "@/components/ui/Button";
 import { ArrowRight, ArrowUpRight, Close, Menu, Phone } from "@/components/ui/Icons";
 import type { ServiceLink } from "@/content/services";
 import { useBiz } from "@/components/preview/BizContext";
-import { telOf } from "@/lib/biz-core";
+import { L, telOf } from "@/lib/biz-core";
 import { isPhone } from "@/lib/phone";
 import { OpenBadge } from "./OpenBadge";
 
+// Serbian labels are in the server HTML (the same words as i18n/sr), so a Serbian preview's header never
+// waits for the translation pass and is on screen from the first paint.
 const nav = [
-  { label: "Services", href: "/services", mega: true },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Our work", href: "/work" },
-  { label: "Reviews", href: "/reviews" },
-  { label: "Areas", href: "/service-areas" },
-  { label: "About", href: "/about" },
+  { label: "Services", sr: "Usluge", href: "/services", mega: true },
+  { label: "Pricing", sr: "Cene", href: "/pricing" },
+  { label: "Our work", sr: "Naši radovi", href: "/work" },
+  { label: "Reviews", sr: "Utisci", href: "/reviews" },
+  { label: "Areas", sr: "Gde radimo", href: "/service-areas" },
+  { label: "About", sr: "O nama", href: "/about" },
 ];
 
 const mobileExtra = [
-  { label: "Emergency tips", href: "/emergency-tips" },
-  { label: "FAQ", href: "/faq" },
-  { label: "Contact", href: "/contact" },
+  { label: "Emergency tips", sr: "Saveti za hitne slučajeve", href: "/emergency-tips" },
+  { label: "FAQ", sr: "Česta pitanja", href: "/faq" },
+  { label: "Contact", sr: "Kontakt", href: "/contact" },
 ];
 
 export function Header({ services }: { services: ServiceLink[] }) {
@@ -113,7 +115,7 @@ export function Header({ services }: { services: ServiceLink[] }) {
         href="#main"
         className="sr-only z-[100] rounded-full bg-petrol px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
-        Skip to content
+        {L(biz, "Skip to content", "Preskoči na sadržaj")}
       </a>
       <header
         ref={ref}
@@ -141,7 +143,7 @@ export function Header({ services }: { services: ServiceLink[] }) {
               <Logo tone={dark ? "light" : "dark"} />
             </Link>
 
-            <nav aria-label="Main" className="hidden xl:block">
+            <nav aria-label={L(biz, "Main", "Glavni meni")} className="hidden xl:block">
               <ul className="flex items-center gap-1">
                 {nav.map((item) => {
                   const active = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
@@ -156,7 +158,7 @@ export function Header({ services }: { services: ServiceLink[] }) {
                           dark ? "hover:bg-white/10" : "hover:bg-abyss/5",
                         )}
                       >
-                        {item.label}
+                        {L(biz, item.label, item.sr)}
                         {active && (
                           <span className="absolute inset-x-3.5 -bottom-0.5 mx-auto h-[3px] w-1.5 rounded-full bg-current" aria-hidden />
                         )}
@@ -180,13 +182,13 @@ export function Header({ services }: { services: ServiceLink[] }) {
               </a>
               <span className="hidden sm:block">
                 <Button href="/book" size="md">
-                  Book a plumber
+                  {L(biz, "Book a plumber", "Zakažite majstora")}
                 </Button>
               </span>
               <button
                 type="button"
                 onClick={() => setOpen(true)}
-                aria-label="Open menu"
+                aria-label={L(biz, "Open menu", "Otvori meni")}
                 aria-expanded={open}
                 aria-controls="mobile-menu"
                 className={clsx(

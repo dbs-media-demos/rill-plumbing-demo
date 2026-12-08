@@ -85,12 +85,12 @@ export function HomeHero({ biz = defaultBiz, hero = "3d" }: { biz?: Biz; hero?: 
                 <span className="accent font-normal text-spray">{biz.area}.</span>
               </span>
               <span className="block pb-[0.06em] phone:hidden">
-                <span>{biz.tagline ?? "Water where"}</span>
+                <span>{biz.tagline ?? L(biz, "Water where", "Voda tamo")}</span>
               </span>
               {!biz.tagline && (
                 <span className="block pb-[0.12em] phone:hidden">
                   <span>
-                    it <span className="accent font-normal text-spray">belongs.</span>
+                    {L(biz, "it", "gde")} <span className="accent font-normal text-spray">{L(biz, "belongs.", "joj je mesto.")}</span>
                   </span>
                 </span>
               )}
@@ -132,7 +132,7 @@ export function HomeHero({ biz = defaultBiz, hero = "3d" }: { biz?: Biz; hero?: 
             </p>
             <div className="mt-8 flex flex-wrap gap-3 phone:hidden">
               <Button href="/book" size="lg" icon={<ArrowRight size={18} />}>
-                Book a plumber
+                {L(biz, "Book a plumber", "Zakažite majstora")}
               </Button>
               {biz.phone && (
                 <Button href={telOf(biz)!} size="lg" variant="outline-light" icon={<Phone size={18} />}>
@@ -156,10 +156,10 @@ export function HomeHero({ biz = defaultBiz, hero = "3d" }: { biz?: Biz; hero?: 
           </li>
           )}
           <li className="flex items-center gap-2">
-            <Shield size={18} /> Licensed &amp; insured
+            <Shield size={18} /> {L(biz, "Licensed & insured", "Licencirani i osigurani")}
           </li>
-          <li>No overtime charges, ever</li>
-          <li>1-year labor warranty</li>
+          <li>{L(biz, "No overtime charges, ever", "Bez doplata za noć i vikend")}</li>
+          <li>{L(biz, "1-year labor warranty", "Godinu dana garancije na rad")}</li>
           {/* The 3D valve's hint: its space is always there, it shows once the live scene does (HeroPipes) */}
           <li aria-hidden className="invisible ml-auto flex items-center gap-2 text-white/65 opacity-0 transition-opacity duration-700 group-data-[live]:visible group-data-[live]:opacity-100">
             <span className="inline-block size-1.5 rounded-full bg-spray group-data-[valve=closed]:bg-alert" />
