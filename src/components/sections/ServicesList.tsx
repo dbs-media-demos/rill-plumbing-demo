@@ -2,15 +2,20 @@
 
 import Image from "next/image";
 import Link from "@/components/ui/Link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import type { ServiceLink } from "@/content/services";
 import { ArrowUpRight } from "@/components/ui/Icons";
 import { Reveal, SplitReveal } from "@/components/ui/Reveal";
+import { isPhone } from "@/lib/phone";
+import { prefersReducedMotion } from "@/lib/gsap";
 
 /**
  * Typographic service index. On desktop a photo window follows the cursor and
  * swaps images as you move down the list; on phones each row carries its thumbnail.
+ * On desktop the list is plumbed into the Pipeline beside it: as a row's divider passes the water front
+ * (62% down the screen, where the pipe's water is), it fills with water from left to right up to the pipe,
+ * and the fitting where it meets the pipe turns yellow like the pipe's wet joints.
  */
 export function ServicesList({ services }: { services: ServiceLink[] }) {
   const wrap = useRef<HTMLDivElement>(null);
@@ -40,6 +45,63 @@ export function ServicesList({ services }: { services: ServiceLink[] }) {
     cancelAnimationFrame(pos.current.raf);
     pos.current.raf = requestAnimationFrame(loop);
   };
+  useEffect(() => {
+    const list = wrap.current;
+    const section = list?.closest("section");
+    if (!list || !section || isPhone()) return;
+    const pipe = list.closest<HTMLElement>(".pipeline");
+    const rows = [...list.querySelectorAll<HTMLElement>("li")].map((li) => ({
+      li,
+      wet: li.querySelector<HTMLElement>("[data-wet]")!,
+      joint: li.querySelector<HTMLElement>("[data-joint]")!,
+      left: false,
+    }));
+    const reduce = prefersReducedMotion();
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const front = window.innerHeight * 0.62;
+      const bottoms = rows.map((r) => r.li.getBoundingClientRect().bottom);
+      rows.forEach((r, i) => {
+        const p = reduce ? 1 : Math.min(1, Math.max(0, (front - bottoms[i]) / 170));
+        r.wet.style.transform = `scaleX(${p})`;
+        // the water reaches the fitting last when the pipe is on the right, first when it's on the left
+        r.joint.classList.toggle("is-wet", r.left ? p > 0.02 : p >= 0.98);
+      });
+    };
+    const measure = () => {
+      const px = parseFloat(getComputedStyle(section).getPropertyValue("--pipe-x"));
+      const pl = pipe?.getBoundingClientRect().left ?? 0;
+      const boxes = rows.map((r) => r.li.getBoundingClientRect());
+      rows.forEach((r, i) => {
+        const b = boxes[i];
+        const known = Number.isFinite(px);
+        const x = known ? pl + px - b.left : b.width; // the pipe, in the row's own coordinates
+        r.left = known && x < b.width / 2;
+        const from = r.left ? x : 0;
+        const to = r.left ? b.width : x;
+        r.wet.style.left = `${from}px`;
+        r.wet.style.width = `${Math.max(0, to - from)}px`;
+        r.joint.style.left = `${x - 8}px`;
+        r.joint.style.display = known ? "block" : "none";
+      });
+      update();
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(update);
+    };
+    measure();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", measure);
+    pipe?.addEventListener("pipe:measure", measure);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", measure);
+      pipe?.removeEventListener("pipe:measure", measure);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, []);
+
   const onLeave = () => {
     setHover(null);
     cancelAnimationFrame(pos.current.raf);
@@ -63,7 +125,9 @@ export function ServicesList({ services }: { services: ServiceLink[] }) {
         <div ref={wrap} className="relative mt-14 phone:mt-3" onPointerMove={onMove} onPointerEnter={onEnter} onPointerLeave={onLeave}>
           <Reveal as="ul" stagger={0.05} y={30} className="border-t border-abyss/10 phone:grid phone:grid-cols-2 phone:gap-2 phone:border-t-0">
             {services.map((s, i) => (
-              <li key={s.slug} className="border-b border-abyss/10 phone:min-w-0 phone:border-b-0 phone:last:col-span-2">
+              <li key={s.slug} className="relative border-b border-abyss/10 phone:min-w-0 phone:border-b-0 phone:last:col-span-2">
+                <span aria-hidden data-wet className="svc-wet phone:hidden" />
+                <span aria-hidden data-joint className="rail-joint pointer-events-none absolute -bottom-[9px] z-[25] hidden h-[18px] w-4 rounded-[5px] phone:!hidden" />
                 <Link
                   href={`/services/${s.slug}`}
                   onPointerEnter={() => setHover(i)}

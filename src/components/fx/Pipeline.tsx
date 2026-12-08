@@ -28,6 +28,8 @@ type Geometry = {
   map: { y: number; l: number }[];
   joints: { x: number; y: number; l: number }[];
   pieces: PipePiece[];
+  /** x of the pipe beside each [data-pipe] section, in order */
+  sideX: number[];
 };
 
 function build(width: number, height: number, seams: number[], gutter: number): Geometry {
@@ -41,9 +43,13 @@ function build(width: number, height: number, seams: number[], gutter: number): 
   const joints: Geometry["joints"] = [];
   const pieces: PipePiece[] = [];
   const arc = (Math.PI * R) / 2;
+  const sideX = [x];
 
   for (const s of seams) {
-    if (s - R <= y + 10 || s + R >= height - 10) continue;
+    if (s - R <= y + 10 || s + R >= height - 10) {
+      sideX.push(x);
+      continue;
+    }
     const nx = xs[1 - side];
     const dir = nx > x ? 1 : -1;
     // down to the elbow
@@ -67,12 +73,13 @@ function build(width: number, height: number, seams: number[], gutter: number): 
     x = nx;
     y = s + R;
     side = 1 - side;
+    sideX.push(x);
   }
   pieces.push({ kind: "line", a: [x, y], b: [x, height], l0: l, l1: l + height - y });
   l += height - y;
   d += ` L${x} ${height}`;
   map.push({ y: height, l });
-  return { d, total: l, map, joints, pieces };
+  return { d, total: l, map, joints, pieces, sideX };
 }
 
 function lengthAt(map: Geometry["map"], y: number) {
@@ -135,13 +142,17 @@ export function Pipeline({ children, flat = false }: { children: ReactNode; flat
       const height = el.scrollHeight;
       const top = rect.top + window.scrollY;
       const seams: number[] = [];
-      el.querySelectorAll<HTMLElement>("[data-pipe]").forEach((sec, i) => {
+      const sections = el.querySelectorAll<HTMLElement>("[data-pipe]");
+      sections.forEach((sec, i) => {
         if (i === 0) return;
         const box = sec.parentElement?.classList.contains("pin-spacer") ? sec.parentElement : sec;
         seams.push(box.getBoundingClientRect().top + window.scrollY - top);
       });
       const gutter = width < 640 ? 7 : width < 1024 ? 14 : Math.max(24, Math.min(40, (width - 1408) / 2 + 30));
       geo = build(width, height, seams, gutter);
+      // Sections that tie into the pipe (the services rows) read where it runs beside them.
+      sections.forEach((sec, i) => sec.style.setProperty("--pipe-x", `${geo!.sideX[i] ?? geo!.sideX[0]}px`));
+      el.dispatchEvent(new Event("pipe:measure"));
       s.setAttribute("viewBox", `0 0 ${width} ${height}`);
       s.style.height = `${height}px`;
       base.setAttribute("d", geo.d);

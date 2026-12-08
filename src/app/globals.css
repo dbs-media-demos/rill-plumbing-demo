@@ -1232,3 +1232,18 @@ html[data-loading] [data-hero] * {
     opacity: 0.28;
   }
 }
+
+/* Services rows plumbed into the Pipeline: the divider fills with water up to the pipe (ServicesList) */
+.svc-wet {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  height: 3px;
+  border-radius: 3px;
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--color-river-2), #35c2e0 70%, var(--color-spray));
+  box-shadow: 0 0 10px rgba(53, 194, 224, 0.45);
+  transition: transform 0.45s var(--ease-out-expo);
+}
