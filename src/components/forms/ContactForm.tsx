@@ -57,7 +57,7 @@ export function ContactForm() {
   const input = (err?: string) =>
     clsx(
       "mt-2 block min-h-12 w-full rounded-2xl bg-porcelain px-4 py-3 ring-1 focus:outline-none focus:ring-2",
-      err ? "ring-alert focus:ring-alert" : "ring-abyss/12 focus:ring-bonnet",
+      err ? "ring-alert focus:ring-alert" : "ring-abyss/12 focus:ring-petrol",
     );
 
   return (
@@ -69,7 +69,7 @@ export function ContactForm() {
             <label
               key={t}
               className={clsx(
-                "flex min-h-11 cursor-pointer items-center rounded-full px-4 text-sm font-semibold ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                "flex min-h-11 cursor-pointer items-center rounded-full px-4 text-sm font-semibold ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                 topic === t ? "bg-abyss text-white ring-abyss" : "ring-abyss/15",
               )}
             >

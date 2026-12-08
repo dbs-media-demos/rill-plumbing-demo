@@ -111,7 +111,7 @@ export function Header({ services }: { services: ServiceLink[] }) {
     <>
       <a
         href="#main"
-        className="sr-only z-[100] rounded-full bg-bonnet px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="sr-only z-[100] rounded-full bg-petrol px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
         Skip to content
       </a>

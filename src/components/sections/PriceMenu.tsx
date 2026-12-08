@@ -99,7 +99,7 @@ function PriceRow({ item, open, closedOnPhone, onToggle }: { item: PriceItem; op
           <span
             className={clsx(
               "grid size-10 place-items-center rounded-full transition-[transform,background-color,color] duration-500 ease-[var(--ease-out-expo)] phone:size-8",
-              open ? "rotate-45 bg-bonnet text-white" : "bg-abyss/5 group-hover:bg-abyss/10",
+              open ? "rotate-45 bg-petrol text-white" : "bg-abyss/5 group-hover:bg-abyss/10",
               closedOnPhone && "phone:!rotate-0 phone:!bg-abyss/5 phone:!text-abyss",
             )}
           >
@@ -134,7 +134,7 @@ function PriceRow({ item, open, closedOnPhone, onToggle }: { item: PriceItem; op
                 </strong>
               </p>
               <p className="mt-1 text-slate">Exact flat price confirmed on site, before work starts.</p>
-              <Link href={`/book?service=${item.service}`} className="mt-3 inline-flex font-semibold phone:mt-1.5 text-bonnet underline-offset-4 hover:underline">
+              <Link href={`/book?service=${item.service}`} className="mt-3 inline-flex font-semibold phone:mt-1.5 text-petrol underline-offset-4 hover:underline">
                 Book this job →
               </Link>
             </div>

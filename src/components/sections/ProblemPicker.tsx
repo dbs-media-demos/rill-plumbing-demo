@@ -64,7 +64,7 @@ export function ProblemPicker({ services, initial = "burst", compact }: { servic
           <div>
             <p className="eyebrow text-river">Tell us what&apos;s happening</p>
             <SplitReveal as="h2" className="t-1 mt-4 font-display font-semibold phone:mt-2" id="problem-heading">
-              What&apos;s the <span className="accent font-normal text-bonnet">problem?</span>
+              What&apos;s the <span className="accent font-normal text-petrol">problem?</span>
             </SplitReveal>
           </div>
           {!compact && (
@@ -114,7 +114,7 @@ export function ProblemPicker({ services, initial = "burst", compact }: { servic
               })}
               <Link
                 href="/book"
-                className="flex aspect-square flex-col justify-between rounded-[1.6rem] border border-dashed border-abyss/25 p-4 text-abyss transition-colors hover:border-bonnet hover:text-bonnet sm:p-5 phone:!aspect-auto phone:h-[5.25rem] phone:w-[7.75rem] phone:rounded-[1.2rem] phone:!p-2.5"
+                className="flex aspect-square flex-col justify-between rounded-[1.6rem] border border-dashed border-abyss/25 p-4 text-abyss transition-colors hover:border-petrol hover:text-petrol sm:p-5 phone:!aspect-auto phone:h-[5.25rem] phone:w-[7.75rem] phone:rounded-[1.2rem] phone:!p-2.5"
               >
                 <span className="grid size-11 place-items-center rounded-full bg-abyss/5 phone:size-8">
                   <ArrowRight size={20} />

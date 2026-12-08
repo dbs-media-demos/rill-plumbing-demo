@@ -143,8 +143,8 @@ export function ShutoffFinder() {
             const on = p.id === active;
             return (
               <g key={p.id} className="cursor-pointer" onClick={() => setActive(p.id)} aria-hidden>
-                {on && <circle cx={p.x} cy={p.y} r="30" fill="none" stroke="#5a48e0" strokeWidth="3" className="animate-ping [transform-box:fill-box] [transform-origin:center]" />}
-                <circle cx={p.x} cy={p.y} r={on ? 22 : 18} fill={on ? "#5a48e0" : p.priority ? "#e5484d" : "#06222f"} stroke="#fff" strokeWidth="4" />
+                {on && <circle cx={p.x} cy={p.y} r="30" fill="none" stroke="#0e7470" strokeWidth="3" className="animate-ping [transform-box:fill-box] [transform-origin:center]" />}
+                <circle cx={p.x} cy={p.y} r={on ? 22 : 18} fill={on ? "#0e7470" : p.priority ? "#e5484d" : "#06222f"} stroke="#fff" strokeWidth="4" />
                 <text x={p.x} y={p.y + 6} textAnchor="middle" fontSize="18" fontWeight="700" fill="#fff">
                   {p.n}
                 </text>
@@ -166,7 +166,7 @@ export function ShutoffFinder() {
               onClick={() => setActive(p.id)}
               className={clsx(
                 "flex min-h-11 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors",
-                p.id === active ? "bg-bonnet text-white" : "bg-abyss/5 hover:bg-abyss/10",
+                p.id === active ? "bg-petrol text-white" : "bg-abyss/5 hover:bg-abyss/10",
               )}
             >
               <span

@@ -229,7 +229,7 @@ export function Pipeline({ children, flat = false }: { children: ReactNode; flat
           <linearGradient id="pipe-water" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#0e86a6" />
             <stop offset="0.5" stopColor="#35c2e0" />
-            <stop offset="1" stopColor="#5a48e0" />
+            <stop offset="1" stopColor="#0e7470" />
           </linearGradient>
         </defs>
         <path data-base className="pipe-base" strokeLinecap="round" strokeLinejoin="round" />

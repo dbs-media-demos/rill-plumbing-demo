@@ -106,12 +106,12 @@ export function HomeContent({ biz = defaultBiz, hero = "3d", children }: { biz?:
           <TrustStrip biz={biz} />
           <div className="phone:order-13">{biz.preview ? <PreviewMap biz={biz} /> : <EtaMap cities={cityLinks} />}</div>
 
-          <section data-pipe aria-labelledby="prices-heading" className="section-y relative bg-white phone:order-7">
+          <section data-pipe aria-labelledby="prices-heading" className="section-y relative bg-water phone:order-7">
             <div className="container-x grid gap-12 max-lg:grid-cols-[minmax(0,1fr)] lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 phone:gap-5">
               <div className="lg:sticky lg:top-32 lg:self-start">
                 <p className="eyebrow text-river">Upfront pricing</p>
                 <SplitReveal as="h2" id="prices-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
-                  Know the price <span className="accent font-normal text-bonnet">first.</span>
+                  Know the price <span className="accent font-normal text-petrol">first.</span>
                 </SplitReveal>
                 <p className="mt-6 max-w-md text-lg text-slate phone:mt-3 phone:text-[0.98rem]">
                   Flat prices per job, never per hour. These are our most-booked jobs; your exact price is confirmed on site before
@@ -145,7 +145,7 @@ export function HomeContent({ biz = defaultBiz, hero = "3d", children }: { biz?:
             <PromiseStack />
           </div>
 
-          <section data-pipe aria-labelledby="heater-heading" className="section-y relative bg-white phone:order-11">
+          <section data-pipe aria-labelledby="heater-heading" className="section-y relative bg-water phone:order-11">
             <div className="container-x grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 phone:gap-5">
               <div>
                 <div className="flex items-end gap-3">
@@ -153,7 +153,7 @@ export function HomeContent({ biz = defaultBiz, hero = "3d", children }: { biz?:
                   <p className="eyebrow text-river">Water heaters</p>
                 </div>
                 <SplitReveal as="h2" id="heater-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
-                  Tank or <span className="accent font-normal text-bonnet">tankless?</span>
+                  Tank or <span className="accent font-normal text-petrol">tankless?</span>
                 </SplitReveal>
                 <p className="mt-6 max-w-md text-lg text-slate phone:mt-3 phone:text-[0.98rem]">
                   Drag to compare. Most replacements happen the same day you call, and our sizing guide tells you which one your
@@ -217,18 +217,18 @@ export function HomeContent({ biz = defaultBiz, hero = "3d", children }: { biz?:
             <div className="container-x">
               <p className="eyebrow text-river">Send a plumber</p>
               <h2 id="request-heading" className="t-1 mt-2 font-display font-semibold">
-                Tell us <span className="accent font-normal text-bonnet">what&apos;s wrong.</span>
+                Tell us <span className="accent font-normal text-petrol">what&apos;s wrong.</span>
               </h2>
               <CallbackForm />
             </div>
           </section>
 
-          <section data-pipe aria-labelledby="faq-heading" className="section-y relative bg-white phone:order-15">
+          <section data-pipe aria-labelledby="faq-heading" className="section-y relative bg-water phone:order-15">
             <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 phone:gap-5">
               <div>
                 <p className="eyebrow text-river">FAQ</p>
                 <SplitReveal as="h2" id="faq-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
-                  Good <span className="accent font-normal text-bonnet">questions.</span>
+                  Good <span className="accent font-normal text-petrol">questions.</span>
                 </SplitReveal>
                 <p className="mt-6 max-w-sm text-lg text-slate phone:mt-3 phone:text-[0.98rem]">Straight answers about pricing, timing and who shows up at your door.</p>
                 <div className="mt-8 flex items-center gap-6 phone:hidden">

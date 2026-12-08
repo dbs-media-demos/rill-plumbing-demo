@@ -48,7 +48,7 @@ export function PromiseStack() {
         <div className="max-w-3xl">
           <p className="eyebrow text-river">The Clean-Up Promise</p>
           <SplitReveal as="h2" id="promise-stack-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
-            Four things that <span className="accent font-normal text-bonnet">never</span> change.
+            Four things that <span className="accent font-normal text-petrol">never</span> change.
           </SplitReveal>
         </div>
 

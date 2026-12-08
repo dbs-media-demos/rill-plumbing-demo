@@ -203,7 +203,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
                     <label
                       key={p.id}
                       className={clsx(
-                        "flex cursor-pointer flex-col gap-3 rounded-2xl p-4 ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                        "flex cursor-pointer flex-col gap-3 rounded-2xl p-4 ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                         on ? "pi-live bg-abyss text-white ring-abyss" : "ring-abyss/12 hover:ring-abyss/40",
                       )}
                     >
@@ -217,7 +217,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
                 })}
                 <label
                   className={clsx(
-                    "flex cursor-pointer flex-col justify-end gap-3 rounded-2xl p-4 ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                    "flex cursor-pointer flex-col justify-end gap-3 rounded-2xl p-4 ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                     data.problem === "other" ? "bg-abyss text-white ring-abyss" : "ring-abyss/12 hover:ring-abyss/40",
                   )}
                 >
@@ -263,7 +263,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
                   <label
                     key={v}
                     className={clsx(
-                      "cursor-pointer rounded-2xl p-5 ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                      "cursor-pointer rounded-2xl p-5 ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                       data.when === v ? (v === "now" ? "bg-alert text-white ring-alert" : "bg-abyss text-white ring-abyss") : "ring-abyss/12 hover:ring-abyss/40",
                     )}
                   >
@@ -293,7 +293,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
                         <label
                           key={w}
                           className={clsx(
-                            "flex min-h-11 cursor-pointer items-center rounded-full px-4 text-sm font-semibold ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                            "flex min-h-11 cursor-pointer items-center rounded-full px-4 text-sm font-semibold ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                             data.window === w ? "bg-abyss text-white ring-abyss" : "ring-abyss/15",
                           )}
                         >
@@ -353,7 +353,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
                     <label
                       key={h}
                       className={clsx(
-                        "flex min-h-11 cursor-pointer items-center rounded-full px-4 text-sm font-semibold ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                        "flex min-h-11 cursor-pointer items-center rounded-full px-4 text-sm font-semibold ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                         data.home === h ? "bg-abyss text-white ring-abyss" : "ring-abyss/15",
                       )}
                     >
@@ -394,7 +394,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
                     <label
                       key={c}
                       className={clsx(
-                        "flex min-h-11 cursor-pointer items-center rounded-full px-5 text-sm font-semibold capitalize ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                        "flex min-h-11 cursor-pointer items-center rounded-full px-5 text-sm font-semibold capitalize ring-1 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                         data.contact === c ? "bg-abyss text-white ring-abyss" : "ring-abyss/15",
                       )}
                     >
@@ -457,7 +457,7 @@ export function BookingForm({ services, cities }: { services: ServiceLink[]; cit
 const inputCls = (err?: boolean) =>
   clsx(
     "mt-2 block min-h-12 w-full rounded-2xl bg-porcelain px-4 py-3 text-abyss ring-1 transition-shadow placeholder:text-slate/60 focus:outline-none focus:ring-2",
-    err ? "ring-alert focus:ring-alert" : "ring-abyss/12 focus:ring-bonnet",
+    err ? "ring-alert focus:ring-alert" : "ring-abyss/12 focus:ring-petrol",
   );
 
 function Field({ label, id, error, className, children }: { label: string; id: string; error?: string; className?: string; children: ReactNode }) {

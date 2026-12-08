@@ -7,7 +7,7 @@ import clsx from "clsx";
 type Variant = "primary" | "light" | "outline" | "outline-light" | "dark" | "sunny";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-bonnet text-white hover:bg-bonnet-deep shadow-[0_14px_30px_-12px_rgba(90,72,224,0.7)]",
+  primary: "bg-petrol text-white hover:bg-petrol-deep shadow-[0_14px_30px_-12px_rgba(14,116,112,0.7)]",
   light: "bg-white text-abyss hover:bg-foam",
   outline: "border border-abyss/20 text-abyss hover:border-abyss/60 bg-transparent",
   "outline-light": "border border-white/30 text-white hover:border-white/80 bg-white/5 backdrop-blur-sm",

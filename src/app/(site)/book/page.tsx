@@ -43,7 +43,7 @@ export default function BookPage() {
           <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
             <div>
               <h1 className="t-1 anim-heading font-display font-semibold">
-                Book a <span className="accent font-normal text-bonnet">plumber.</span>
+                Book a <span className="accent font-normal text-petrol">plumber.</span>
               </h1>
               <p className="anim-fade mt-4 max-w-xl text-lg text-slate" style={{ ["--d" as string]: "0.2s" }}>
                 Four quick steps. No payment needed. Emergencies are faster by phone:{" "}

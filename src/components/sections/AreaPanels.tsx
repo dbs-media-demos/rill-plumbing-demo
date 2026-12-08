@@ -21,7 +21,7 @@ export function AreaPanels({ cities }: { cities: CityLink[] }) {
             <div>
               <p className="eyebrow text-river">Where we work</p>
               <SplitReveal as="h2" id="areas-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
-                Six cities. <span className="accent font-normal text-bonnet">One standard.</span>
+                Six cities. <span className="accent font-normal text-petrol">One standard.</span>
               </SplitReveal>
             </div>
           </div>
@@ -77,7 +77,7 @@ export function AreaPanels({ cities }: { cities: CityLink[] }) {
                     </span>
                     <span
                       className={clsx(
-                        "grid size-11 shrink-0 place-items-center rounded-full bg-white/15 backdrop-blur transition-all duration-500 group-hover:bg-bonnet phone:hidden",
+                        "grid size-11 shrink-0 place-items-center rounded-full bg-white/15 backdrop-blur transition-all duration-500 group-hover:bg-petrol phone:hidden",
                         !on && "lg:opacity-0",
                       )}
                     >

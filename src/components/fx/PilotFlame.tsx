@@ -29,7 +29,7 @@ export function PilotFlame({ className }: { className?: string }) {
     <svg ref={root} viewBox="0 0 60 34" width="68" height="38" aria-hidden className={className}>
       <defs>
         <linearGradient id="pilot-flame" x1="0" y1="1" x2="0" y2="0">
-          <stop offset="0" stopColor="#5a48e0" />
+          <stop offset="0" stopColor="#0e7470" />
           <stop offset="0.55" stopColor="#35c2e0" />
           <stop offset="1" stopColor="#cdeff5" stopOpacity="0.6" />
         </linearGradient>

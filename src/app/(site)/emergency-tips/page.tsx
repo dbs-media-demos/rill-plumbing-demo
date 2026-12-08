@@ -73,7 +73,7 @@ export default function EmergencyTipsPage() {
         <div className="container-x">
           <p className="eyebrow text-river">Shut-off finder</p>
           <SplitReveal as="h2" id="finder-heading" className="t-2 mt-4 max-w-3xl font-display font-semibold">
-            Seven valves every Texas home <span className="accent font-normal text-bonnet">should know.</span>
+            Seven valves every Texas home <span className="accent font-normal text-petrol">should know.</span>
           </SplitReveal>
           <p className="mt-4 max-w-2xl text-lg text-slate">Tap a number to see where it usually is and how to close it.</p>
           <div className="mt-12">
@@ -82,10 +82,10 @@ export default function EmergencyTipsPage() {
         </div>
       </section>
 
-      <section className="section-y bg-white" aria-labelledby="scenarios-heading">
+      <section className="section-y bg-water" aria-labelledby="scenarios-heading">
         <div className="container-x">
           <SplitReveal as="h2" id="scenarios-heading" className="t-2 font-display font-semibold">
-            The first <span className="accent font-normal text-bonnet">ten minutes.</span>
+            The first <span className="accent font-normal text-petrol">ten minutes.</span>
           </SplitReveal>
           <Reveal as="ul" stagger={0.08} className="mt-12 grid gap-5 md:grid-cols-2">
             {scenarios.map((sc) => (

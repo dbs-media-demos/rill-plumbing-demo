@@ -31,7 +31,7 @@ export default function FaqPage() {
         crumbs={[{ name: "FAQ", path: "/faq" }]}
         compact
       />
-      <section className="section-y bg-white" aria-label="Questions">
+      <section className="section-y bg-water" aria-label="Questions">
         <div className="container-x space-y-20">
           {faqGroups.map((g) => (
             <div key={g.id} className="grid gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">

@@ -89,7 +89,7 @@ export default async function CityPage({ params }: Params) {
         <div className="container-x">
           <p className="eyebrow text-river">Local knowledge</p>
           <SplitReveal as="h2" id="local-heading" className="t-2 mt-4 max-w-4xl font-display font-semibold">
-            What we fix most in <span className="accent font-normal text-bonnet">{c.name}.</span>
+            What we fix most in <span className="accent font-normal text-petrol">{c.name}.</span>
           </SplitReveal>
           <Reveal as="ul" stagger={0.08} className="mt-12 grid gap-5 md:grid-cols-3">
             {c.local.map((l, i) => (
@@ -147,11 +147,11 @@ export default async function CityPage({ params }: Params) {
         </div>
       </section>
 
-      <section className="section-y bg-white" aria-labelledby="city-faq">
+      <section className="section-y bg-water" aria-labelledby="city-faq">
         <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
             <SplitReveal as="h2" id="city-faq" className="t-2 font-display font-semibold">
-              {c.name} <span className="accent font-normal text-bonnet">FAQ.</span>
+              {c.name} <span className="accent font-normal text-petrol">FAQ.</span>
             </SplitReveal>
             <p className="mt-6 text-slate">Also serving:</p>
             <ul className="mt-3 flex flex-wrap gap-2">

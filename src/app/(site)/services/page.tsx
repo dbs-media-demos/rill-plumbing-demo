@@ -54,7 +54,7 @@ export default function ServicesPage() {
         <div className="container-x">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SplitReveal as="h2" id="all-services" className="t-2 font-display font-semibold">
-              What we <span className="accent font-normal text-bonnet">fix.</span>
+              What we <span className="accent font-normal text-petrol">fix.</span>
             </SplitReveal>
             <p className="max-w-md text-slate">Tap any service for what&apos;s included, typical prices and how the job runs.</p>
           </div>

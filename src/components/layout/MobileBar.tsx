@@ -23,7 +23,7 @@ export function MobileBar() {
         )}
         <Link
           href={onBook ? "#booking" : "/book"}
-          className="flex min-h-12 items-center justify-center gap-1.5 whitespace-nowrap rounded-2xl bg-bonnet text-[0.95rem] font-semibold text-white max-[359px]:text-[0.84rem] max-[359px]:[&>svg]:hidden"
+          className="flex min-h-12 items-center justify-center gap-1.5 whitespace-nowrap rounded-2xl bg-petrol text-[0.95rem] font-semibold text-white max-[359px]:text-[0.84rem] max-[359px]:[&>svg]:hidden"
         >
           <Calendar size={17} />
           {L(biz, "Book a plumber", "Zakažite majstora")}

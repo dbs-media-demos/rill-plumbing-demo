@@ -141,11 +141,11 @@ export default async function ServicePage({ params }: Params) {
       </section>
 
       {/* How it works */}
-      <section className="section-y bg-white" aria-labelledby="steps-heading">
+      <section className="section-y bg-water" aria-labelledby="steps-heading">
         <div className="container-x">
           <p className="eyebrow text-river">How it works</p>
           <SplitReveal as="h2" id="steps-heading" className="t-2 mt-4 font-display font-semibold">
-            Four steps, <span className="accent font-normal text-bonnet">zero guesswork.</span>
+            Four steps, <span className="accent font-normal text-petrol">zero guesswork.</span>
           </SplitReveal>
           <Reveal as="ol" stagger={0.1} className="relative mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {s.steps.map((st, i) => (
@@ -166,7 +166,7 @@ export default async function ServicePage({ params }: Params) {
           <div className="container-x">
             <p className="eyebrow text-river">Water-heater guide</p>
             <SplitReveal as="h2" id="guide-heading" className="t-2 mt-4 font-display font-semibold">
-              Tank vs tankless, <span className="accent font-normal text-bonnet">sized for your home.</span>
+              Tank vs tankless, <span className="accent font-normal text-petrol">sized for your home.</span>
             </SplitReveal>
             <Reveal className="mt-12">
               <HeaterCompare />
@@ -197,12 +197,12 @@ export default async function ServicePage({ params }: Params) {
 
       {s.slug === "emergency-plumbing" && <ProblemPicker services={serviceLinks} initial="burst" compact />}
 
-      <section className="section-y bg-white" aria-labelledby="svc-faq">
+      <section className="section-y bg-water" aria-labelledby="svc-faq">
         <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
             <p className="eyebrow text-river">FAQ</p>
             <SplitReveal as="h2" id="svc-faq" className="t-2 mt-4 font-display font-semibold">
-              {s.short}, <span className="accent font-normal text-bonnet">answered.</span>
+              {s.short}, <span className="accent font-normal text-petrol">answered.</span>
             </SplitReveal>
           </div>
           <Accordion items={s.faqs} />

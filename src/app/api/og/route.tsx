@@ -34,7 +34,7 @@ export async function GET(req: Request) {
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, width: "100%" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
             <svg width="60" height="60" viewBox="0 0 64 64">
-              <rect width="64" height="64" rx="16" fill="#5a48e0" />
+              <rect width="64" height="64" rx="16" fill="#0e7470" />
               <path d="M21 30v9a11 11 0 0 0 22 0v-9" fill="none" stroke="#fff" strokeWidth="7" strokeLinecap="round" />
               <path d="M32 6s-7.5 9.6-7.5 14.2a7.5 7.5 0 0 0 15 0C39.5 15.6 32 6 32 6Z" fill="#ffcb47" />
             </svg>

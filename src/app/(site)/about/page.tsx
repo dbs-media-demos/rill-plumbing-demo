@@ -88,11 +88,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section-y bg-white" aria-labelledby="team-heading">
+      <section className="section-y bg-water" aria-labelledby="team-heading">
         <div className="container-x">
           <p className="eyebrow text-river">The team</p>
           <SplitReveal as="h2" id="team-heading" className="t-2 mt-4 font-display font-semibold">
-            The people at <span className="accent font-normal text-bonnet">your door.</span>
+            The people at <span className="accent font-normal text-petrol">your door.</span>
           </SplitReveal>
           <Reveal as="ul" stagger={0.08} className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {team.map((m) => (
@@ -122,7 +122,7 @@ export default function AboutPage() {
           <div>
             <p className="eyebrow text-river">What we stand for</p>
             <SplitReveal as="h2" id="values-heading" className="t-2 mt-4 font-display font-semibold">
-              Boring promises, <span className="accent font-normal text-bonnet">kept.</span>
+              Boring promises, <span className="accent font-normal text-petrol">kept.</span>
             </SplitReveal>
             <div className="mt-8 rounded-[1.6rem] bg-white p-6 ring-1 ring-abyss/8">
               <p className="font-semibold">Licensed &amp; insured</p>

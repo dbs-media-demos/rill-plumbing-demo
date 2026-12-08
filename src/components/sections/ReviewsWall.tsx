@@ -85,7 +85,7 @@ export function ReviewsWall({ biz = defaultBiz }: { biz?: Biz }) {
           </div>
           <SplitReveal as="h2" id="reviews-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
             {biz.preview ? (sr ? "Komšije, " : `${biz.area}, `) : "North Dallas, "}
-            <span className="accent font-normal text-bonnet">{sr ? "njihovim rečima." : "in their words."}</span>
+            <span className="accent font-normal text-petrol">{sr ? "njihovim rečima." : "in their words."}</span>
           </SplitReveal>
         </div>
         {(biz.rating || !biz.preview) && (

@@ -46,13 +46,13 @@ export function ServicesList({ services }: { services: ServiceLink[] }) {
   };
 
   return (
-    <section data-pipe aria-labelledby="services-heading" className="section-y relative bg-white">
+    <section data-pipe aria-labelledby="services-heading" className="section-y relative bg-water">
       <div className="container-x">
         <div className="grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-end phone:gap-2.5">
           <div>
             <p className="eyebrow text-river">Services</p>
             <SplitReveal as="h2" id="services-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
-              Everything wet, <span className="accent font-normal text-bonnet">handled.</span>
+              Everything wet, <span className="accent font-normal text-petrol">handled.</span>
             </SplitReveal>
           </div>
           <p className="max-w-md text-lg text-slate lg:justify-self-end phone:text-[0.98rem]">
@@ -81,7 +81,7 @@ export function ServicesList({ services }: { services: ServiceLink[] }) {
                     <span
                       className={clsx(
                         "block font-display text-[1.6rem] font-semibold leading-none tracking-tight transition-[transform,color] duration-500 ease-[var(--ease-out-expo)] sm:text-4xl lg:text-[3.4rem] phone:!text-[0.94rem] phone:!leading-[1.08]",
-                        "group-hover:translate-x-3 group-hover:text-bonnet",
+                        "group-hover:translate-x-3 group-hover:text-petrol",
                       )}
                     >
                       {s.name}
@@ -93,7 +93,7 @@ export function ServicesList({ services }: { services: ServiceLink[] }) {
                       <span className="block text-sm text-slate">From</span>
                       <span className="font-display text-2xl font-semibold tracking-tight">{s.from}</span>
                     </span>
-                    <span className="grid size-11 place-items-center rounded-full bg-abyss/5 transition-[background-color,color,transform] duration-500 group-hover:rotate-45 group-hover:bg-bonnet group-hover:text-white">
+                    <span className="grid size-11 place-items-center rounded-full bg-abyss/5 transition-[background-color,color,transform] duration-500 group-hover:rotate-45 group-hover:bg-petrol group-hover:text-white">
                       <ArrowUpRight size={20} />
                     </span>
                   </span>

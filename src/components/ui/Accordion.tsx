@@ -38,7 +38,7 @@ export function Accordion({ items, initial = 0, tone = "light" }: { items: Item[
                 <span
                   className={clsx(
                     "grid size-10 shrink-0 place-items-center rounded-full transition-[transform,background-color,color] duration-500 ease-[var(--ease-out-expo)] phone:size-8",
-                    on ? "rotate-45 bg-bonnet text-white" : tone === "dark" ? "bg-white/10" : "bg-abyss/5",
+                    on ? "rotate-45 bg-petrol text-white" : tone === "dark" ? "bg-white/10" : "bg-abyss/5",
                     !settled && "phone:!rotate-0 phone:!bg-abyss/5 phone:!text-current",
                   )}
                 >

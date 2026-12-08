@@ -91,8 +91,8 @@ export function Cursor() {
     >
       <div
         className="grid size-9 place-items-center rounded-full border border-river-2/70 text-[0] transition-[width,height,background-color,border-color,font-size] duration-500 ease-[var(--ease-out-expo)]
-          [[data-mode=hover]_&]:size-14 [[data-mode=hover]_&]:border-bonnet/60 [[data-mode=hover]_&]:bg-bonnet/10
-          [[data-mode=label]_&]:size-24 [[data-mode=label]_&]:border-transparent [[data-mode=label]_&]:bg-bonnet [[data-mode=label]_&]:text-[0.8rem]"
+          [[data-mode=hover]_&]:size-14 [[data-mode=hover]_&]:border-petrol/60 [[data-mode=hover]_&]:bg-petrol/10
+          [[data-mode=label]_&]:size-24 [[data-mode=label]_&]:border-transparent [[data-mode=label]_&]:bg-petrol [[data-mode=label]_&]:text-[0.8rem]"
       >
         <span ref={label} className="font-semibold uppercase tracking-wider text-white" />
       </div>

@@ -76,12 +76,12 @@ export function WorkRail() {
   const items = work.slice(0, 8);
 
   return (
-    <section ref={root} data-pipe aria-labelledby="work-heading" className="relative overflow-hidden bg-white py-20 lg:flex lg:h-[100svh] lg:flex-col lg:justify-center lg:py-0 phone:py-8">
+    <section ref={root} data-pipe aria-labelledby="work-heading" className="relative overflow-hidden bg-porcelain py-20 lg:flex lg:h-[100svh] lg:flex-col lg:justify-center lg:py-0 phone:py-8">
       <div className="container-x flex flex-wrap items-end justify-between gap-6 phone:gap-2">
         <div>
           <p className="eyebrow text-river">Recent work</p>
           <h2 id="work-heading" className="t-2 mt-3 font-display font-semibold phone:mt-2">
-            Fresh from the <span className="accent font-normal text-bonnet">van.</span>
+            Fresh from the <span className="accent font-normal text-petrol">van.</span>
           </h2>
         </div>
         <Link href="/work" className="inline-flex items-center gap-2 font-semibold text-abyss underline-offset-4 hover:underline">

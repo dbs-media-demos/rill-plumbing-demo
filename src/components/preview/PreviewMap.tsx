@@ -17,11 +17,11 @@ export function PreviewMap({ biz }: { biz: Biz }) {
           <SplitReveal as="h2" id="where-heading" className="t-1 mt-4 font-display font-semibold phone:mt-2">
             {biz.lang === "sr" ? (
               <>
-                Brzo <span className="accent font-normal text-bonnet">do vas.</span>
+                Brzo <span className="accent font-normal text-petrol">do vas.</span>
               </>
             ) : (
               <>
-                {biz.area}, <span className="accent font-normal text-bonnet">fast.</span>
+                {biz.area}, <span className="accent font-normal text-petrol">fast.</span>
               </>
             )}
           </SplitReveal>

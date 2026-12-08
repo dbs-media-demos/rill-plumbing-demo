@@ -43,7 +43,7 @@ export default function ServiceAreasPage() {
       <section className="section-y bg-porcelain" aria-labelledby="cities-heading">
         <div className="container-x">
           <SplitReveal as="h2" id="cities-heading" className="t-2 font-display font-semibold">
-            Pick your <span className="accent font-normal text-bonnet">city.</span>
+            Pick your <span className="accent font-normal text-petrol">city.</span>
           </SplitReveal>
           <Reveal as="ul" stagger={0.07} className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {cities.map((c) => (
@@ -65,7 +65,7 @@ export default function ServiceAreasPage() {
                           <span className="block font-display text-3xl font-semibold tracking-tight">{c.name}, TX</span>
                           <span className="text-sm text-white/80">~{c.eta} min average arrival</span>
                         </span>
-                        <span className="grid size-11 place-items-center rounded-full bg-white/15 backdrop-blur transition-colors group-hover:bg-bonnet">
+                        <span className="grid size-11 place-items-center rounded-full bg-white/15 backdrop-blur transition-colors group-hover:bg-petrol">
                           <ArrowUpRight size={20} />
                         </span>
                       </span>

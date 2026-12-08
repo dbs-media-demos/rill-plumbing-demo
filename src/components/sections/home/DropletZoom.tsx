@@ -76,7 +76,7 @@ export function DropletZoom() {
             The Rill way
           </p>
           <p data-intro className="t-2 mx-auto mt-4 max-w-4xl px-4 font-display font-semibold text-abyss phone:mt-2">
-            Every job starts <span className="accent font-normal text-bonnet">exactly</span> the same way.
+            Every job starts <span className="accent font-normal text-petrol">exactly</span> the same way.
           </p>
         </div>
 

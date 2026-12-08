@@ -52,7 +52,7 @@ export function CallbackForm() {
   const input = (err?: string) =>
     clsx(
       "mt-1 block min-h-12 w-full rounded-2xl bg-white px-4 py-2.5 ring-1 focus:outline-none focus:ring-2",
-      err ? "ring-alert focus:ring-alert" : "ring-abyss/12 focus:ring-bonnet",
+      err ? "ring-alert focus:ring-alert" : "ring-abyss/12 focus:ring-petrol",
     );
 
   return (

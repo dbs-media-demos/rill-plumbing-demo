@@ -18,12 +18,13 @@
   --color-spray: #cdeff5;
   --color-foam: #e8f7fa;
   --color-porcelain: #f6f8f7;
+  --color-water: #e9f2f1;
   --color-mist: #e3ebed;
   --color-slate: #3d5560;
   --color-tide: #9fc3cd;
-  --color-bonnet: #5a48e0;
-  --color-bonnet-deep: #4535c4;
-  --color-bonnet-soft: #b9b0ff;
+  --color-petrol: #0e7470;
+  --color-petrol-deep: #0a5753;
+  --color-petrol-soft: #9ad9d2;
   --color-sunny: #ffcb47;
   --color-alert: #e5484d;
 
@@ -65,12 +66,12 @@ body {
 }
 
 ::selection {
-  background: var(--color-bonnet);
+  background: var(--color-petrol);
   color: #fff;
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-bonnet);
+  outline: 3px solid var(--color-petrol);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -615,7 +616,7 @@ input[type="range"].range::-webkit-slider-thumb {
   margin-top: -10px;
   border-radius: 99px;
   background: #fff;
-  border: 6px solid var(--color-bonnet);
+  border: 6px solid var(--color-petrol);
   box-shadow: 0 6px 16px rgba(6, 34, 47, 0.25);
 }
 input[type="range"].range::-moz-range-thumb {
@@ -623,7 +624,7 @@ input[type="range"].range::-moz-range-thumb {
   height: 16px;
   border-radius: 99px;
   background: #fff;
-  border: 6px solid var(--color-bonnet);
+  border: 6px solid var(--color-petrol);
 }
 
 /* ───────────────────────────── view transitions ───────────────────────────── */

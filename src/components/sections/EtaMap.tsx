@@ -238,7 +238,7 @@ export function EtaMap({ cities }: { cities: CityLink[] }) {
               aria-describedby={zipError ? "eta-zip-error" : undefined}
               className="min-h-12 w-full rounded-full bg-white/8 px-5 text-white ring-1 ring-white/15 placeholder:text-white/60 focus:outline-none focus:ring-2 focus:ring-spray"
             />
-            <button type="submit" aria-label="Check arrival time" className="grid size-12 shrink-0 place-items-center rounded-full bg-bonnet text-white hover:bg-bonnet-deep">
+            <button type="submit" aria-label="Check arrival time" className="grid size-12 shrink-0 place-items-center rounded-full bg-petrol text-white hover:bg-petrol-deep">
               <ArrowRight size={20} />
             </button>
           </form>
@@ -340,15 +340,15 @@ export function EtaMap({ cities }: { cities: CityLink[] }) {
 
               {vans.map((v) => (
                 <g key={v.id} data-van={v.id}>
-                  <circle cx="14" cy="14" r="22" fill="rgba(90,72,224,0.25)" />
-                  <rect x="0" y="4" width="28" height="20" rx="6" fill="#5a48e0" />
+                  <circle cx="14" cy="14" r="22" fill="rgba(42,178,168,0.28)" />
+                  <rect x="0" y="4" width="28" height="20" rx="6" fill="#16a198" stroke="#9ad9d2" strokeWidth="1.5" />
                   <path d="M6 14h10M11 9v10" stroke="#fff" strokeWidth="2.5" strokeLinecap="round" />
                 </g>
               ))}
             </svg>
             <div className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-4 rounded-full bg-abyss/70 px-4 py-2 text-xs text-white/80 backdrop-blur phone:static phone:justify-center phone:gap-3 phone:rounded-none phone:bg-transparent phone:px-3 phone:pb-2.5 phone:pt-0 phone:backdrop-blur-none">
               <span className="flex items-center gap-1.5">
-                <span className="inline-block h-3 w-4 rounded-[3px] bg-bonnet" /> Rill van
+                <span className="inline-block h-3 w-4 rounded-[3px] bg-[#16a198] ring-1 ring-petrol-soft" /> Rill van
               </span>
               <span className="flex items-center gap-1.5">
                 <span className="inline-block size-2.5 rounded-full bg-white" /> Service city

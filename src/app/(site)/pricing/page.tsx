@@ -70,11 +70,11 @@ export default function PricingPage() {
         }
       />
 
-      <section className="section-y bg-white" aria-labelledby="menu-heading">
+      <section className="section-y bg-water" aria-labelledby="menu-heading">
         <div className="container-x">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SplitReveal as="h2" id="menu-heading" className="t-2 font-display font-semibold">
-              The price <span className="accent font-normal text-bonnet">menu.</span>
+              The price <span className="accent font-normal text-petrol">menu.</span>
             </SplitReveal>
             <p className="max-w-md text-slate">
               Typical flat prices for common jobs. Starting prices from {usd(129)}; your exact price is confirmed on site before work starts.
@@ -110,7 +110,7 @@ export default function PricingPage() {
       <section className="section-y bg-porcelain" aria-labelledby="pricing-faq">
         <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <SplitReveal as="h2" id="pricing-faq" className="t-2 font-display font-semibold">
-            Pricing <span className="accent font-normal text-bonnet">questions.</span>
+            Pricing <span className="accent font-normal text-petrol">questions.</span>
           </SplitReveal>
           <Accordion items={faqs} />
         </div>

@@ -184,7 +184,7 @@ export function HeaterSizer() {
                 <label
                   key={f.id}
                   className={clsx(
-                    "flex min-h-11 cursor-pointer items-center gap-2 rounded-full px-4 text-[0.95rem] font-medium ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-bonnet",
+                    "flex min-h-11 cursor-pointer items-center gap-2 rounded-full px-4 text-[0.95rem] font-medium ring-1 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-petrol",
                     checked ? "bg-abyss text-white ring-abyss" : "bg-white ring-abyss/15 hover:ring-abyss/40",
                   )}
                 >
